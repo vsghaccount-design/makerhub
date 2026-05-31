@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/makerhub/static/js/main.2dbfe451.js",
+    "index.html": "/makerhub/index.html",
+    "main.2dbfe451.js.map": "/makerhub/static/js/main.2dbfe451.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.2dbfe451.js"
+  ]
+}
